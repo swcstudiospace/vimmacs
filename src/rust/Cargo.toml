@@ -1,0 +1,109 @@
+[package]
+name = "vimmacs-core"
+version = "1.0.0"
+edition = "2021"
+authors = ["Vimmacs Contributors"]
+description = "Secure AI-integrated terminal development environment"
+license = "MIT"
+repository = "https://github.com/your-username/vimmacs"
+keywords = ["editor", "ai", "terminal", "neovim", "emacs"]
+categories = ["command-line-utilities", "development-tools"]
+readme = "../../README.md"
+
+[dependencies]
+# Core async runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# Serialization and configuration
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# HTTP client for API integration
+reqwest = { version = "0.11", features = ["json", "rustls-tls"], default-features = false }
+
+# Security and cryptography
+ring = "0.17"
+aes-gcm = "0.10"
+argon2 = "0.5"
+rand = "0.8"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+
+# Input validation and sanitization
+regex = "1.10"
+html-escape = "0.2"
+
+# CLI and TUI
+clap = { version = "4.4", features = ["derive"] }
+ratatui = "0.25"
+crossterm = "0.27"
+
+# Logging and error handling
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1.0"
+thiserror = "1.0"
+
+# File system and path handling
+walkdir = "2.4"
+notify = "6.1"
+dirs = "5.0"
+
+# Inter-process communication
+socket2 = "0.5"
+
+# Performance monitoring
+metrics = "0.21"
+
+# Configuration management
+figment = { version = "0.10", features = ["toml", "env", "json"] }
+
+# Time and date handling
+chrono = { version = "1.0", features = ["serde"] }
+
+# Hexadecimal encoding
+hex = "0.4"
+
+# System utility checking
+which = "6.0"
+
+# Directory walking and file system
+walkdir = "2.4"
+
+# Pattern matching
+glob-match = "0.2"
+
+# System information
+num_cpus = "1.16"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+proptest = "1.4"
+tempfile = "3.8"
+
+[features]
+default = ["secure", "ai-integration", "editor-bridge"]
+secure = ["ring", "aes-gcm", "argon2"]
+ai-integration = ["reqwest"]
+editor-bridge = ["socket2"]
+performance = ["metrics"]
+development = ["tracing-subscriber/env-filter"]
+
+[[bin]]
+name = "vimmacs"
+path = "src/main.rs"
+
+[lib]
+name = "vimmacs_core"
+path = "src/lib.rs"
+
+# Security-focused build configuration
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+debug = true
+overflow-checks = true
