@@ -222,7 +222,7 @@ impl Bridge {
         let editor_id = Uuid::new_v4().to_string();
         let working_directory = working_dir
             .map(|p| p.to_path_buf())
-            .unwrap_or_else(|| std::env::current_dir().unwrap_or_else(|| "/tmp".into()));
+            .unwrap_or_else(|| std::env::current_dir().unwrap_or_else(|_| "/tmp".into()));
         
         info!("Starting {:?} editor instance: {}", editor_type, editor_id);
         

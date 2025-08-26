@@ -1,0 +1,12 @@
+/home/ubuntu/src/repos/vimmacs/src/rust/target/debug/deps/metrics-9310da47a32eba19.d: /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/lib.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/atomics.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/common.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/cow.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/handles.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/key.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/label.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/recorder.rs
+
+/home/ubuntu/src/repos/vimmacs/src/rust/target/debug/deps/libmetrics-9310da47a32eba19.rmeta: /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/lib.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/atomics.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/common.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/cow.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/handles.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/key.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/label.rs /home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/recorder.rs
+
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/lib.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/atomics.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/common.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/cow.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/handles.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/key.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/label.rs:
+/home/ubuntu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/metrics-0.21.1/src/recorder.rs:

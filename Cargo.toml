@@ -1,0 +1,105 @@
+# Vimmacs WebAssembly Runtime Workspace
+# Production-ready distributed development environment
+
+[workspace]
+members = [
+    "src/rust",                    # Original Vimmacs core
+    "src/wasm-runtime",           # WebAssembly runtime with Wasmer
+    "src/wasm-core",              # Vimmacs core compiled for WebAssembly
+    "src/auth-service",           # Authentication and security service
+    "src/deno-frontend",          # Deno-based TypeScript frontend
+    "src/client-sdk",             # Client SDK for macOS/iOS apps
+]
+
+resolver = "2"
+
+[workspace.dependencies]
+# WebAssembly runtime dependencies
+wasmer = "4.2"
+wasmer-wasi = "4.2" 
+wasmtime = "15.0"
+wasmtime-wasi = "15.0"
+
+# Async runtime
+tokio = { version = "1.35", features = ["full"] }
+tokio-tungstenite = "0.20"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+bincode = "1.3"
+
+# Cryptography and security
+ring = "0.17"
+aes-gcm = "0.10"
+argon2 = "0.5"
+rand = "0.8"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+ed25519-dalek = { version = "2.0", features = ["serde"] }
+x25519-dalek = { version = "2.0", features = ["serde"] }
+rustls = { version = "0.21", features = ["dangerous_configuration"] }
+rustls-native-certs = "0.6"
+
+# HTTP client and server
+reqwest = { version = "0.11", features = ["json", "rustls-tls"], default-features = false }
+axum = { version = "0.7", features = ["ws", "macros"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+
+# Error handling and logging
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# CLI and configuration
+clap = { version = "4.4", features = ["derive"] }
+figment = { version = "0.10", features = ["toml", "env", "json"] }
+
+# System utilities
+which = "6.0"
+dirs = "5.0"
+notify = "6.1"
+
+# Time and date
+chrono = { version = "0.4", features = ["serde"] }
+
+# Networking
+socket2 = "0.5"
+
+# Performance and monitoring
+metrics = "0.21"
+metrics-exporter-prometheus = "0.12"
+
+[workspace.metadata.security]
+# Security-focused workspace configuration
+audit-on-build = true
+deny-unsafe-code = false  # Required for WebAssembly runtime FFI
+require-security-review = true
+
+[profile.release]
+# Optimized for production deployment
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+opt-level = 3
+
+[profile.wasm]
+# WebAssembly-specific optimizations
+inherits = "release"
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+debug = true
+overflow-checks = true
+incremental = true
+
+[profile.test]
+debug = true
+overflow-checks = true

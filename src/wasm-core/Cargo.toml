@@ -1,0 +1,70 @@
+[package]
+name = "vimmacs-wasm-core"
+version = "1.0.0"
+edition = "2021"
+authors = ["Vimmacs Contributors"]
+description = "Vimmacs core functionality compiled for WebAssembly"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# WebAssembly System Interface (WASI) support
+wasi = "0.11"
+wasmtime-wasi = { workspace = true }
+
+# Core functionality (re-export selected modules from main crate)
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# Security (WebAssembly-compatible subset)
+ring = { workspace = true }
+rand = { workspace = true, features = ["wasm-bindgen"] }
+uuid = { workspace = true }
+
+# Async runtime (wasm-compatible)
+tokio = { workspace = true, features = [
+    "rt", 
+    "sync", 
+    "time", 
+    "macros",
+    "io-util"
+] }
+
+# WebAssembly bindings
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+web-sys = { version = "0.3", features = [
+    "console",
+    "WebSocket",
+    "MessageEvent",
+    "CloseEvent",
+    "ErrorEvent",
+] }
+
+# Logging for WebAssembly
+tracing = { workspace = true }
+tracing-wasm = "0.2"
+
+# Configuration management
+toml = { workspace = true }
+
+# Time handling (wasm-compatible)
+chrono = { workspace = true, features = ["wasmbind"] }
+
+# File system operations via WASI
+wasi-common = "15.0"
+
+[features]
+default = ["wasi", "editor-bridge", "ai-integration"]
+wasi = []
+editor-bridge = []
+ai-integration = []
+browser = ["wasm-bindgen", "web-sys", "js-sys"]
+
+[package.metadata.wasm-pack.profile.release]
+wee_alloc = false  # Use default allocator for better security

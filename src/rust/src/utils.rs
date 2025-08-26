@@ -30,7 +30,7 @@ pub struct ProjectInfo {
 }
 
 /// Supported project types
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
 pub enum ProjectType {
     Rust,
     Python,
@@ -205,10 +205,10 @@ impl FileSystemUtils {
             ("Makefile", ProjectType::Cpp, "cpp", Some("make")),
         ];
         
-        for &(file_pattern, project_type, language, build_system) in &config_indicators {
+        for &(file_pattern, ref project_type, language, build_system) in &config_indicators {
             let config_path = path.join(file_pattern);
             if config_path.exists() || (file_pattern.contains('*') && Self::glob_exists(path, file_pattern).await) {
-                project_info.project_type = project_type;
+                project_info.project_type = project_type.clone();
                 project_info.main_language = Some(language.to_string());
                 project_info.build_system = build_system.map(|s| s.to_string());
                 project_info.config_files.push(config_path);

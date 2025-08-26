@@ -559,8 +559,8 @@ impl Config {
         
         // Configuration sources in priority order (last wins)
         let figment = Figment::new()
-            // 1. Built-in defaults
-            .merge(Self::default())
+            // 1. Built-in defaults (use serialized config)
+            .merge(figment::providers::Serialized::defaults(Self::default()))
             // 2. System-wide configuration
             .merge(Toml::file("/etc/vimmacs/config.toml"))
             // 3. User configuration directory

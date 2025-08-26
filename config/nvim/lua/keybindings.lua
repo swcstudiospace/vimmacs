@@ -1,0 +1,97 @@
+-- Auto-generated NeoVim keybindings from unified configuration
+-- DO NOT EDIT DIRECTLY - Edit unified-keybindings.toml instead
+
+local keymap = vim.keymap.set
+local opts = { noremap = true, silent = true }
+
+-- Leader key configuration
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
+
+-- ESSENTIAL KEYBINDINGS
+-- <leader>ff: Find files in project (command not specified)
+-- <leader>fr: Find recently opened files (command not specified)
+-- <C-s>: Save current file (command not specified)
+-- <leader>bb: Switch between buffers (command not specified)
+-- <leader>bd: Kill current buffer (command not specified)
+-- <leader>pf: Find files in project (command not specified)
+-- <leader>ps: Search in project (command not specified)
+-- <leader>/: Search in current file (command not specified)
+-- <leader>sg: Grep in project (command not specified)
+-- <leader>sl: Live grep in project (command not specified)
+-- gd: Go to definition (command not specified)
+-- gr: Find references (command not specified)
+-- K: Show hover information (command not specified)
+-- <leader>gs: Git status (command not specified)
+-- <leader>gc: Git commit (command not specified)
+-- <C-h>: Focus left window (command not specified)
+-- <C-l>: Focus right window (command not specified)
+-- <C-k>: Focus up window (command not specified)
+-- <C-j>: Focus down window (command not specified)
+-- <leader>tt: Toggle terminal (command not specified)
+-- <leader>e: Toggle file explorer (command not specified)
+-- <leader>q: Quick quit (command not specified)
+-- <leader>Q: Quit all (command not specified)
+-- u: Undo (command not specified)
+-- <C-r>: Redo (command not specified)
+-- y: Copy (command not specified)
+-- p: Paste (command not specified)
+-- d: Cut (command not specified)
+
+-- USEFUL KEYBINDINGS
+-- <leader>fs: Save all modified files (command not specified)
+-- ]b: Next buffer (command not specified)
+-- [b: Previous buffer (command not specified)
+-- <leader>bl: List all buffers (command not specified)
+-- <leader>pp: Switch project (command not specified)
+-- <leader>pc: Compile project (command not specified)
+-- <leader>pt: Run project tests (command not specified)
+-- <leader>ss: Search symbols (command not specified)
+-- <leader>rn: Rename symbol (command not specified)
+-- <leader>ca: Code actions (command not specified)
+-- <leader>cf: Format document (command not specified)
+-- ]d: Next diagnostic (command not specified)
+-- [d: Previous diagnostic (command not specified)
+-- <leader>dl: List diagnostics (command not specified)
+-- <leader>gp: Git push (command not specified)
+-- <leader>gP: Git pull (command not specified)
+-- <leader>gb: Git blame (command not specified)
+-- <leader>gd: Git diff (command not specified)
+-- <leader>gl: Git log (command not specified)
+-- <leader>gB: Git branches (command not specified)
+-- <leader>wh: Split window horizontally (command not specified)
+-- <leader>wv: Split window vertically (command not specified)
+-- <leader>wc: Close window (command not specified)
+-- <leader>wm: Maximize current window (command not specified)
+-- <leader>tn: New terminal (command not specified)
+-- <leader>th: Horizontal terminal (command not specified)
+-- <leader>tv: Vertical terminal (command not specified)
+-- <leader>E: Focus file explorer (command not specified)
+-- <leader>hk: Describe key (command not specified)
+-- <leader>hf: Describe function (command not specified)
+-- <leader>hv: Describe variable (command not specified)
+-- <leader>hm: Man page (command not specified)
+-- <leader>R: Restart editor (command not specified)
+-- ggVG: Select all (command not specified)
+-- gcc: Toggle line comment (command not specified)
+-- gbc: Toggle block comment (command not specified)
+-- za: Toggle fold (command not specified)
+-- zR: Open all folds (command not specified)
+-- zM: Close all folds (command not specified)
+
+-- VIMMACS KEYBINDINGS
+-- <leader>ve: Switch between NeoVim and Emacs (command not specified)
+-- <leader>va: Open AI chat (command not specified)
+-- <leader>vm: Access terminal multiplexer (command not specified)
+-- <leader>vs: Session management (command not specified)
+-- <leader>vr: Reload configuration (command not specified)
+-- <leader>vp: Show performance monitor (command not specified)
+-- <leader>vl: LSP manager interface (command not specified)
+
+-- DEBUG KEYBINDINGS
+-- <leader>db: Toggle breakpoint (command not specified)
+-- <leader>dc: Continue debugging (command not specified)
+-- <leader>do: Step over (command not specified)
+-- <leader>di: Step into (command not specified)
+-- <leader>du: Step out (command not specified)
+

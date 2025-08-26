@@ -59,7 +59,7 @@ metrics = "0.21"
 figment = { version = "0.10", features = ["toml", "env", "json"] }
 
 # Time and date handling
-chrono = { version = "1.0", features = ["serde"] }
+chrono = { version = "0.4", features = ["serde"] }
 
 # Hexadecimal encoding
 hex = "0.4"
@@ -67,8 +67,7 @@ hex = "0.4"
 # System utility checking
 which = "6.0"
 
-# Directory walking and file system
-walkdir = "2.4"
+# Directory walking and file system (already included above)
 
 # Pattern matching
 glob-match = "0.2"
@@ -83,11 +82,11 @@ tempfile = "3.8"
 
 [features]
 default = ["secure", "ai-integration", "editor-bridge"]
-secure = ["ring", "aes-gcm", "argon2"]
-ai-integration = ["reqwest"]
-editor-bridge = ["socket2"]
-performance = ["metrics"]
-development = ["tracing-subscriber/env-filter"]
+secure = []
+ai-integration = []
+editor-bridge = []
+performance = []
+development = []
 
 [[bin]]
 name = "vimmacs"

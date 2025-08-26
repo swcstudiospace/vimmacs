@@ -1,0 +1,498 @@
+# Vimmacs Unified Keybindings Configuration
+# This file defines consistent keybindings across NeoVim and Doom Emacs
+# Format: [category.action] with nvim and emacs specific bindings
+
+[meta]
+description = "Unified keybindings for consistent experience across editors"
+version = "1.0.0"
+leader_key = "SPC"  # Space as leader key for both editors
+
+# File Operations
+[file.find]
+description = "Find files in project"
+nvim = "<leader>ff"
+emacs = "SPC f f"
+category = "essential"
+
+[file.recent]
+description = "Find recently opened files"
+nvim = "<leader>fr"
+emacs = "SPC f r"
+category = "essential"
+
+[file.save]
+description = "Save current file"
+nvim = "<C-s>"
+emacs = "C-x C-s"
+category = "essential"
+
+[file.save_all]
+description = "Save all modified files"
+nvim = "<leader>fs"
+emacs = "SPC f S"
+category = "useful"
+
+# Buffer Management
+[buffer.switch]
+description = "Switch between buffers"
+nvim = "<leader>bb"
+emacs = "SPC b b"
+category = "essential"
+
+[buffer.kill]
+description = "Kill current buffer"
+nvim = "<leader>bd"
+emacs = "SPC b d"
+category = "essential"
+
+[buffer.next]
+description = "Next buffer"
+nvim = "]b"
+emacs = "SPC b n"
+category = "useful"
+
+[buffer.previous]
+description = "Previous buffer"
+nvim = "[b"
+emacs = "SPC b p"
+category = "useful"
+
+[buffer.list]
+description = "List all buffers"
+nvim = "<leader>bl"
+emacs = "SPC b l"
+category = "useful"
+
+# Project Operations
+[project.find_files]
+description = "Find files in project"
+nvim = "<leader>pf"
+emacs = "SPC p f"
+category = "essential"
+
+[project.search]
+description = "Search in project"
+nvim = "<leader>ps"
+emacs = "SPC p s"
+category = "essential"
+
+[project.switch]
+description = "Switch project"
+nvim = "<leader>pp"
+emacs = "SPC p p"
+category = "useful"
+
+[project.compile]
+description = "Compile project"
+nvim = "<leader>pc"
+emacs = "SPC p c"
+category = "useful"
+
+[project.test]
+description = "Run project tests"
+nvim = "<leader>pt"
+emacs = "SPC p t"
+category = "useful"
+
+# Search Operations
+[search.current_file]
+description = "Search in current file"
+nvim = "<leader>/"
+emacs = "SPC /"
+category = "essential"
+
+[search.project_grep]
+description = "Grep in project"
+nvim = "<leader>sg"
+emacs = "SPC s g"
+category = "essential"
+
+[search.project_live]
+description = "Live grep in project"
+nvim = "<leader>sl"
+emacs = "SPC s l"
+category = "essential"
+
+[search.symbols]
+description = "Search symbols"
+nvim = "<leader>ss"
+emacs = "SPC s s"
+category = "useful"
+
+# LSP Operations
+[lsp.definition]
+description = "Go to definition"
+nvim = "gd"
+emacs = "g d"
+category = "essential"
+
+[lsp.references]
+description = "Find references"
+nvim = "gr"
+emacs = "g r"
+category = "essential"
+
+[lsp.hover]
+description = "Show hover information"
+nvim = "K"
+emacs = "K"
+category = "essential"
+
+[lsp.rename]
+description = "Rename symbol"
+nvim = "<leader>rn"
+emacs = "SPC c r"
+category = "useful"
+
+[lsp.code_action]
+description = "Code actions"
+nvim = "<leader>ca"
+emacs = "SPC c a"
+category = "useful"
+
+[lsp.format]
+description = "Format document"
+nvim = "<leader>cf"
+emacs = "SPC c f"
+category = "useful"
+
+[lsp.diagnostics_next]
+description = "Next diagnostic"
+nvim = "]d"
+emacs = "] d"
+category = "useful"
+
+[lsp.diagnostics_prev]
+description = "Previous diagnostic"
+nvim = "[d"
+emacs = "[ d"
+category = "useful"
+
+[lsp.diagnostics_list]
+description = "List diagnostics"
+nvim = "<leader>dl"
+emacs = "SPC c l"
+category = "useful"
+
+# Git Operations
+[git.status]
+description = "Git status"
+nvim = "<leader>gs"
+emacs = "SPC g s"
+category = "essential"
+
+[git.commit]
+description = "Git commit"
+nvim = "<leader>gc"
+emacs = "SPC g c"
+category = "essential"
+
+[git.push]
+description = "Git push"
+nvim = "<leader>gp"
+emacs = "SPC g p"
+category = "useful"
+
+[git.pull]
+description = "Git pull"
+nvim = "<leader>gP"
+emacs = "SPC g P"
+category = "useful"
+
+[git.blame]
+description = "Git blame"
+nvim = "<leader>gb"
+emacs = "SPC g b"
+category = "useful"
+
+[git.diff]
+description = "Git diff"
+nvim = "<leader>gd"
+emacs = "SPC g d"
+category = "useful"
+
+[git.log]
+description = "Git log"
+nvim = "<leader>gl"
+emacs = "SPC g l"
+category = "useful"
+
+[git.branches]
+description = "Git branches"
+nvim = "<leader>gB"
+emacs = "SPC g B"
+category = "useful"
+
+# Window Management
+[window.split_horizontal]
+description = "Split window horizontally"
+nvim = "<leader>wh"
+emacs = "SPC w -"
+category = "useful"
+
+[window.split_vertical]
+description = "Split window vertically"
+nvim = "<leader>wv"
+emacs = "SPC w |"
+category = "useful"
+
+[window.close]
+description = "Close window"
+nvim = "<leader>wc"
+emacs = "SPC w c"
+category = "useful"
+
+[window.focus_left]
+description = "Focus left window"
+nvim = "<C-h>"
+emacs = "C-h"
+category = "essential"
+
+[window.focus_right]
+description = "Focus right window"
+nvim = "<C-l>"
+emacs = "C-l"
+category = "essential"
+
+[window.focus_up]
+description = "Focus up window"
+nvim = "<C-k>"
+emacs = "C-k"
+category = "essential"
+
+[window.focus_down]
+description = "Focus down window"
+nvim = "<C-j>"
+emacs = "C-j"
+category = "essential"
+
+[window.maximize]
+description = "Maximize current window"
+nvim = "<leader>wm"
+emacs = "SPC w m"
+category = "useful"
+
+# Terminal Operations
+[terminal.toggle]
+description = "Toggle terminal"
+nvim = "<leader>tt"
+emacs = "SPC o t"
+category = "essential"
+
+[terminal.new]
+description = "New terminal"
+nvim = "<leader>tn"
+emacs = "SPC o T"
+category = "useful"
+
+[terminal.horizontal]
+description = "Horizontal terminal"
+nvim = "<leader>th"
+emacs = "SPC t h"
+category = "useful"
+
+[terminal.vertical]
+description = "Vertical terminal"
+nvim = "<leader>tv"
+emacs = "SPC t v"
+category = "useful"
+
+# File Explorer
+[explorer.toggle]
+description = "Toggle file explorer"
+nvim = "<leader>e"
+emacs = "SPC e"
+category = "essential"
+
+[explorer.focus]
+description = "Focus file explorer"
+nvim = "<leader>E"
+emacs = "SPC E"
+category = "useful"
+
+# Help System
+[help.describe_key]
+description = "Describe key"
+nvim = "<leader>hk"
+emacs = "SPC h k"
+category = "useful"
+
+[help.describe_function]
+description = "Describe function"
+nvim = "<leader>hf"
+emacs = "SPC h f"
+category = "useful"
+
+[help.describe_variable]
+description = "Describe variable"
+nvim = "<leader>hv"
+emacs = "SPC h v"
+category = "useful"
+
+[help.man_page]
+description = "Man page"
+nvim = "<leader>hm"
+emacs = "SPC h m"
+category = "useful"
+
+# Vimmacs Specific Operations
+[vimmacs.switch_editor]
+description = "Switch between NeoVim and Emacs"
+nvim = "<leader>ve"
+emacs = "SPC v e"
+category = "vimmacs"
+
+[vimmacs.ai_chat]
+description = "Open AI chat"
+nvim = "<leader>va"
+emacs = "SPC v a"
+category = "vimmacs"
+
+[vimmacs.terminal_multiplexer]
+description = "Access terminal multiplexer"
+nvim = "<leader>vm"
+emacs = "SPC v m"
+category = "vimmacs"
+
+[vimmacs.session_manager]
+description = "Session management"
+nvim = "<leader>vs"
+emacs = "SPC v s"
+category = "vimmacs"
+
+[vimmacs.config_reload]
+description = "Reload configuration"
+nvim = "<leader>vr"
+emacs = "SPC v r"
+category = "vimmacs"
+
+[vimmacs.performance_monitor]
+description = "Show performance monitor"
+nvim = "<leader>vp"
+emacs = "SPC v p"
+category = "vimmacs"
+
+[vimmacs.lsp_manager]
+description = "LSP manager interface"
+nvim = "<leader>vl"
+emacs = "SPC v l"
+category = "vimmacs"
+
+# Quick Actions
+[quick.quit]
+description = "Quick quit"
+nvim = "<leader>q"
+emacs = "SPC q q"
+category = "essential"
+
+[quick.quit_all]
+description = "Quit all"
+nvim = "<leader>Q"
+emacs = "SPC q Q"
+category = "essential"
+
+[quick.restart]
+description = "Restart editor"
+nvim = "<leader>R"
+emacs = "SPC q r"
+category = "useful"
+
+# Debug Operations
+[debug.toggle_breakpoint]
+description = "Toggle breakpoint"
+nvim = "<leader>db"
+emacs = "SPC d b"
+category = "debug"
+
+[debug.continue]
+description = "Continue debugging"
+nvim = "<leader>dc"
+emacs = "SPC d c"
+category = "debug"
+
+[debug.step_over]
+description = "Step over"
+nvim = "<leader>do"
+emacs = "SPC d o"
+category = "debug"
+
+[debug.step_into]
+description = "Step into"
+nvim = "<leader>di"
+emacs = "SPC d i"
+category = "debug"
+
+[debug.step_out]
+description = "Step out"
+nvim = "<leader>du"
+emacs = "SPC d u"
+category = "debug"
+
+# Text Editing
+[edit.undo]
+description = "Undo"
+nvim = "u"
+emacs = "C-/"
+category = "essential"
+
+[edit.redo]
+description = "Redo"
+nvim = "<C-r>"
+emacs = "C-?"
+category = "essential"
+
+[edit.select_all]
+description = "Select all"
+nvim = "ggVG"
+emacs = "C-x h"
+category = "useful"
+
+[edit.copy]
+description = "Copy"
+nvim = "y"
+emacs = "C-w"
+category = "essential"
+
+[edit.paste]
+description = "Paste"
+nvim = "p"
+emacs = "C-y"
+category = "essential"
+
+[edit.cut]
+description = "Cut"
+nvim = "d"
+emacs = "C-k"
+category = "essential"
+
+# Comments
+[comment.toggle_line]
+description = "Toggle line comment"
+nvim = "gcc"
+emacs = "M-;"
+category = "useful"
+
+[comment.toggle_block]
+description = "Toggle block comment"
+nvim = "gbc"
+emacs = "C-c C-c"
+category = "useful"
+
+# Folding
+[fold.toggle]
+description = "Toggle fold"
+nvim = "za"
+emacs = "TAB"
+category = "useful"
+
+[fold.open_all]
+description = "Open all folds"
+nvim = "zR"
+emacs = "C-c C-a"
+category = "useful"
+
+[fold.close_all]
+description = "Close all folds"
+nvim = "zM"
+emacs = "C-c C-t"
+category = "useful"
